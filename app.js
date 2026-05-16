@@ -40,7 +40,7 @@ validate.addEventListener("click", () => {
     const badge = document.createElement("span");
     badge.textContent = skill;
     badge.classList.add("badge");
-    if (compressedResume.toLowerCase().includes(skill.toLowerCase())) {
+    if (compressedResume.includes(skill.toLowerCase())) {
         foundCount++;
         badge.classList.add("bg-success");
         foundDiv.appendChild(badge);
